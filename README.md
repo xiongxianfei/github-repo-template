@@ -57,4 +57,4 @@ If you own many repositories, also create a public `.github` repository with def
 
 ## License
 
-This template ships with the MIT license text as a placeholder. Change it if your project needs a different license.
+Licensed under Apache-2.0.
