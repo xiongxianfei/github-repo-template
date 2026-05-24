@@ -1,59 +1,29 @@
-# <PROJECT_NAME>
+# GitHub Repository Template
 
-Replace this README with a project-specific introduction as soon as the repository has a real public purpose.
+A small, language-agnostic template for starting a new GitHub repository with only the essentials.
 
-## Why this template exists
+## Included
 
-This template is designed for repositories that use Codex regularly and want less repeated setup work. It gives you:
+- `README.md` — project overview and setup notes
+- `LICENSE` — project license
+- `CONTRIBUTING.md` — contribution guidelines
+- `CODE_OF_CONDUCT.md` — community expectations
+- `SECURITY.md` — vulnerability reporting instructions
+- `.gitignore` — common local files to ignore
 
-- one place for durable repo instructions (`AGENTS.md`)
-- a lightweight planning + spec structure for behavior-changing work
-- GitHub community files so new repos start contributor-friendly
-- CI and release workflows that are easy to adapt
-- repo-local Codex skills for verification and release preparation
+## Use this template
 
-## First 15 minutes after creating a repo from this template
+1. Create a new repository from this template.
+2. Replace placeholder text with project-specific details.
+3. Keep only the files your project will actively maintain.
+4. Add tests, scripts, and CI only after the project has real commands to run.
 
-1. Rename the project and replace placeholder text.
-2. Update `AGENTS.md` with the actual build, test, lint, and release commands.
-3. Update `LICENSE`, `SECURITY.md`, and maintainer contact details.
-4. Edit `docs/workflows.md` so it matches how your team actually works.
-5. Replace `scripts/ci.sh` and `scripts/release-verify.sh` with repo-specific commands if needed.
-6. Enable branch protection or rulesets for `main` and require the CI job from `.github/workflows/ci.yml`.
-7. Delete any files you do not actually want to maintain.
+## Recommended repository settings
 
-## Template layout
-
-```text
-.
-├── AGENTS.md
-├── .codex/PLANS.md
-├── .agents/skills/
-├── .github/
-│   ├── ISSUE_TEMPLATE/
-│   ├── pull_request_template.md
-│   └── workflows/
-├── docs/
-│   ├── plan.md
-│   ├── roadmap.md
-│   ├── workflows.md
-│   └── plans/
-├── scripts/
-└── specs/
-```
-
-## Suggested repository settings
-
-- default branch: `main`
-- require pull requests before merge
-- require the `ci` status check
-- require one approval for external-facing changes
-- disable force pushes to protected branches
-- use squash merge unless your project has a strong reason not to
-
-## Suggested follow-up for organizations
-
-If you own many repositories, also create a public `.github` repository with default community health files and workflow templates, then keep only repo-specific differences here.
+- Use `main` as the default branch.
+- Require pull requests before merging when collaborating.
+- Prefer small, focused pull requests.
+- Protect important branches from force pushes.
 
 ## License
 

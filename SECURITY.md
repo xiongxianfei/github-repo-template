@@ -1,22 +1,14 @@
-# Security policy
-
-## Supported versions
-
-Document which versions currently receive security updates.
-
-| Version | Supported |
-| --- | --- |
-| main | yes |
+# Security Policy
 
 ## Reporting a vulnerability
 
-Do not report vulnerabilities in public issues.
+Please do not report security vulnerabilities in public issues.
 
-Send reports to <security-contact@example.com> and include:
+Send reports to `<SECURITY_EMAIL>` and include:
 
 - affected version or commit
 - reproduction steps
-- impact
-- any suggested mitigation
+- potential impact
+- suggested mitigation, if known
 
-We will acknowledge receipt and follow up as soon as possible.
+Maintainers will acknowledge the report and follow up as appropriate.
